@@ -1,0 +1,179 @@
+First Aggie Cyber Bank#1601 East Market Street, Greensboro, NC 27411#336-333-3333
+Johnny#Quest#19391#07/04/1913#1601 East Market Street, Greensboro, NC 27411#336-387-6767#9011#1
+checking#1000-13056#2650.0#2
+credit#01/10/2014#2500.0#Initial deposit
+debit#02/02/2014#150.0#misc debit
+Bradly#Davis#19393#09/14/1953#155 Elm Street, Greensboro, NC 27405#336-322-3131#9515#2
+checking#1000-13057#800.5#4
+credit#01/12/2014#450.0#Initial deposit
+debit#02/01/2014#50.5#misc debit
+debit#10/02/2025#-200.0#Withdrawal from ATM:
+debit#10/02/2025#500.0#Withdrawal from ATM:
+savings#2000-00001#10000.0#1
+credit#02/05/2014#10000.0#Initial deposit
+Maria#Lopez#20401#03/21/1988#42 Oak Ridge Drive, Greensboro, NC 27403#336-555-1100#7781#2
+checking#1000-13058#1275.25#2
+credit#01/15/2014#1200.0#Initial deposit
+debit#02/10/2014#75.25#grocery
+savings#2000-00002#5250.0#2
+credit#01/16/2014#5000.0#Initial deposit
+transfer#02/20/2014#250.0#transfer to checking
+Ahmed#Khan#20402#11/30/1979#909 Willow Ave, Greensboro, NC 27407#336-555-2200#8842#2
+checking#1000-13059#980.75#3
+credit#01/18/2014#800.0#Initial deposit
+debit#02/12/2014#120.0#utilities
+debit#02/25/2014#60.75#restaurant
+savings#2000-00003#3300.0#2
+credit#01/20/2014#3000.0#Initial deposit
+transfer#02/28/2014#300.0#auto transfer
+Li#Wei#20403#05/06/1990#12 Cedar Trail, Greensboro, NC 27409#336-555-3300#6633#2
+checking#1000-13060#1070.1#2
+credit#01/19/2014#950.0#Initial deposit
+debit#02/05/2014#120.1#books
+investment#2100-91001#7500.0#2
+credit#01/25/2014#7000.0#Initial deposit
+credit#02/27/2014#500.0#interest add
+Samantha#Green#20404#08/12/1985#781 Lake Park Rd, Greensboro, NC 27406#336-555-4400#7722#3
+checking#1000-13061#1800.0#2
+credit#01/22/2014#1600.0#Initial deposit
+debit#02/17/2014#200.0#rent split
+savings#2000-00004#4650.0#2
+credit#01/22/2014#4500.0#Initial deposit
+transfer#02/18/2014#150.0#transfer to checking
+loan#2200-77001#10500.0#2
+credit#01/25/2014#10000.0#loan issued
+debit#02/25/2014#500.0#monthly payment
+Robert#Johnson#20405#02/28/1972#33 Maple Court, Greensboro, NC 27410#336-555-5500#5599#1
+savings#2000-00005#2500.0#4
+credit#01/28/2014#2000.0#Initial deposit
+credit#02/10/2014#100.0#interest
+debit#02/14/2014#300.0#gift
+credit#02/28/2014#100.0#interest
+Priya#Patel#20406#10/09/1993#6 Pine Bluff Way, Greensboro, NC 27408#336-555-6600#4488#2
+checking#1000-13062#1240.75#2
+credit#01/23/2014#1100.0#Initial deposit
+debit#02/07/2014#140.75#groceries
+savings#2000-00006#3735.0#3
+credit#01/24/2014#3500.0#Initial deposit
+credit#02/24/2014#35.0#interest
+transfer#02/26/2014#200.0#to checking
+Marcus#Thompson#20407#04/03/1982#801 Birch Lane, Greensboro, NC 27401#336-555-7700#3377#2
+checking#1000-13063#1395.6#2
+credit#01/26/2014#1300.0#Initial deposit
+debit#02/06/2014#95.6#fuel and snacks
+investment#2300-88001#5012.5#2
+credit#01/30/2014#5000.0#Initial deposit
+debit#02/27/2014#12.5#trade fee
+Elena#Garcia#20408#12/05/1991#55 Summit View, Greensboro, NC 27405#336-555-8800#2266#2
+checking#1000-13064#1610.99#2
+credit#01/27/2014#1400.0#Initial deposit
+debit#02/11/2014#210.99#appliances
+savings#2000-00007#4600.0#2
+credit#01/28/2014#4200.0#Initial deposit
+transfer#02/20/2014#400.0#to checking
+James#ONeal#20409#06/16/1987#19 Crestline Dr, Greensboro, NC 27403#336-555-9900#9151#2
+checking#1000-13065#1195.25#3
+credit#01/29/2014#1000.0#Initial deposit
+debit#02/09/2014#150.0#cell phone bill
+debit#02/22/2014#45.25#coffee shop
+savings#2000-00008#2525.0#2
+credit#01/30/2014#2500.0#Initial deposit
+credit#02/28/2014#25.0#interest
+Hannah#Barker#20410#01/11/1995#220 Sunrise Ct, Greensboro, NC 27406#336-555-9911#7320#3
+checking#1000-13066#980.0#2
+credit#02/01/2014#900.0#Initial deposit
+debit#02/12/2014#80.0#dining
+savings#2000-00009#3250.0#2
+credit#02/02/2014#3000.0#Initial deposit
+transfer#02/18/2014#250.0#to checking
+loan#3000-55502#5060.45#2
+credit#02/05/2014#5000.0#loan issued
+debit#02/21/2014#60.45#monthly payment
+Johnny#Quest#19391#07/04/1913#1601 East Market Street, Greensboro, NC 27411#336-387-6767#9011#1
+checking#1000-13056#2650.0#2
+credit#01/10/2014#2500.0#Initial deposit
+debit#02/02/2014#150.0#misc debit
+Bradly#Davis#19393#09/14/1953#155 Elm Street, Greensboro, NC 27405#336-322-3131#9515#2
+checking#1000-13057#500.5#2
+credit#01/12/2014#450.0#Initial deposit
+debit#02/01/2014#50.5#misc debit
+savings#2000-00001#10000.0#1
+credit#02/05/2014#10000.0#Initial deposit
+Maria#Lopez#20401#03/21/1988#42 Oak Ridge Drive, Greensboro, NC 27403#336-555-1100#7781#2
+checking#1000-13058#1275.25#2
+credit#01/15/2014#1200.0#Initial deposit
+debit#02/10/2014#75.25#grocery
+savings#2000-00002#5250.0#2
+credit#01/16/2014#5000.0#Initial deposit
+transfer#02/20/2014#250.0#transfer to checking
+Ahmed#Khan#20402#11/30/1979#909 Willow Ave, Greensboro, NC 27407#336-555-2200#8842#2
+checking#1000-13059#980.75#3
+credit#01/18/2014#800.0#Initial deposit
+debit#02/12/2014#120.0#utilities
+debit#02/25/2014#60.75#restaurant
+savings#2000-00003#3300.0#2
+credit#01/20/2014#3000.0#Initial deposit
+transfer#02/28/2014#300.0#auto transfer
+Li#Wei#20403#05/06/1990#12 Cedar Trail, Greensboro, NC 27409#336-555-3300#6633#2
+checking#1000-13060#1070.1#2
+credit#01/19/2014#950.0#Initial deposit
+debit#02/05/2014#120.1#books
+investment#2100-91001#7500.0#2
+credit#01/25/2014#7000.0#Initial deposit
+credit#02/27/2014#500.0#interest add
+Samantha#Green#20404#08/12/1985#781 Lake Park Rd, Greensboro, NC 27406#336-555-4400#7722#3
+checking#1000-13061#1800.0#2
+credit#01/22/2014#1600.0#Initial deposit
+debit#02/17/2014#200.0#rent split
+savings#2000-00004#4650.0#2
+credit#01/22/2014#4500.0#Initial deposit
+transfer#02/18/2014#150.0#transfer to checking
+loan#2200-77001#10500.0#2
+credit#01/25/2014#10000.0#loan issued
+debit#02/25/2014#500.0#monthly payment
+Robert#Johnson#20405#02/28/1972#33 Maple Court, Greensboro, NC 27410#336-555-5500#5599#1
+savings#2000-00005#2500.0#4
+credit#01/28/2014#2000.0#Initial deposit
+credit#02/10/2014#100.0#interest
+debit#02/14/2014#300.0#gift
+credit#02/28/2014#100.0#interest
+Priya#Patel#20406#10/09/1993#6 Pine Bluff Way, Greensboro, NC 27408#336-555-6600#4488#2
+checking#1000-13062#1240.75#2
+credit#01/23/2014#1100.0#Initial deposit
+debit#02/07/2014#140.75#groceries
+savings#2000-00006#3735.0#3
+credit#01/24/2014#3500.0#Initial deposit
+credit#02/24/2014#35.0#interest
+transfer#02/26/2014#200.0#to checking
+Marcus#Thompson#20407#04/03/1982#801 Birch Lane, Greensboro, NC 27401#336-555-7700#3377#2
+checking#1000-13063#1395.6#2
+credit#01/26/2014#1300.0#Initial deposit
+debit#02/06/2014#95.6#fuel and snacks
+investment#2300-88001#5012.5#2
+credit#01/30/2014#5000.0#Initial deposit
+debit#02/27/2014#12.5#trade fee
+Elena#Garcia#20408#12/05/1991#55 Summit View, Greensboro, NC 27405#336-555-8800#2266#2
+checking#1000-13064#1610.99#2
+credit#01/27/2014#1400.0#Initial deposit
+debit#02/11/2014#210.99#appliances
+savings#2000-00007#4600.0#2
+credit#01/28/2014#4200.0#Initial deposit
+transfer#02/20/2014#400.0#to checking
+James#ONeal#20409#06/16/1987#19 Crestline Dr, Greensboro, NC 27403#336-555-9900#9151#2
+checking#1000-13065#1195.25#3
+credit#01/29/2014#1000.0#Initial deposit
+debit#02/09/2014#150.0#cell phone bill
+debit#02/22/2014#45.25#coffee shop
+savings#2000-00008#2525.0#2
+credit#01/30/2014#2500.0#Initial deposit
+credit#02/28/2014#25.0#interest
+Hannah#Barker#20410#01/11/1995#220 Sunrise Ct, Greensboro, NC 27406#336-555-9911#7320#3
+checking#1000-13066#980.0#2
+credit#02/01/2014#900.0#Initial deposit
+debit#02/12/2014#80.0#dining
+savings#2000-00009#3250.0#2
+credit#02/02/2014#3000.0#Initial deposit
+transfer#02/18/2014#250.0#to checking
+loan#3000-55502#5060.45#2
+credit#02/05/2014#5000.0#loan issued
+debit#02/21/2014#60.45#monthly payment
